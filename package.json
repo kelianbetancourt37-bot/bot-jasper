@@ -1,16 +1,14 @@
 {
   "name": "bot-whatsapp",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bot para Jaspercraft",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "pino": "^10.1.0"
+    "@whiskeysockets/baileys": "^6.6.0",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
   }
 }
